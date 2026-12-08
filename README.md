@@ -1,7 +1,7 @@
  
 
 
-> Open this page at [https://leuenbergerian32-byte.github.io/the-gladiator-game/](https://leuenbergerian32-byte.github.io/the-gladiator-game/)
+
 
 ## Use as Extension
 
